@@ -142,6 +142,9 @@ sup {font-size:.63em; line-height:0; vertical-align:super; margin:0 2px}
 .places {font-size:16px; color:#475064; letter-spacing:-.01em}
 .places span {margin-left:22px}
 .places sup {margin-right:4px}
+.correspondence {display:flex; flex-wrap:wrap; justify-content:center; gap:2px 7px; margin-top:6px; font:420 14px/1.45 var(--sans); color:var(--muted)}
+.correspondence sup {font-size:.85em; color:var(--link)}
+.correspondence a {font-weight:500}
 .resources {display:flex; justify-content:center; gap:12px; margin:22px auto 0}
 .resources a {
   display:inline-flex; align-items:center; justify-content:center; border:1px solid var(--ink);
@@ -246,6 +249,7 @@ dialog::backdrop {background:#141e36a1}
   .authors span {margin:0}
   .places {font-size:13px; line-height:1.55}
   .places span {display:block; margin:0}
+  .correspondence {font-size:13px}
   .resources {gap:7px; margin-top:16px}
   .resources a {font-size:13px; padding:11px 13px; gap:6px}
   .resources svg {width:16px; height:16px}
@@ -321,8 +325,9 @@ dialog::backdrop {background:#141e36a1}
 </nav>
 <header id="top">
   <h1><span>Old Ideas, New Authors:</span> <span>Agent-Tuned Grasp Programs Rival Learned Models</span></h1>
-  <div class="authors">Srinivas Kantha Reddy<sup>1</sup> <span>Avinash Siravuru<sup>2</sup></span> Karthik Desingh<sup>1</sup></div>
+  <div class="authors">Srinivas Kantha Reddy<sup>1,*</sup> <span>Avinash Siravuru<sup>2</sup></span> Karthik Desingh<sup>1</sup></div>
   <div class="places"><sup>1</sup>University of Minnesota Twin Cities <span><sup>2</sup>Independent Researcher</span></div>
+  <div class="correspondence"><span><sup>*</sup>Corresponding author</span> <a href="mailto:kanth042@umn.edu">kanth042@umn.edu</a></div>
   <div class="resources">
     <a data-paper href="https://arxiv.org/abs/2612.50692" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H5V2Z M14 2v6h5M9 12h6m-6 4h6"/></svg>Paper (arXiv)</a>
     <a href="https://github.com/sri299792458/GraspProg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg>Code</a>
